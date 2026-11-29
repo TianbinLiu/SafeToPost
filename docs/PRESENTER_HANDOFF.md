@@ -11,7 +11,7 @@ covers the evidence. His slides are **16–20** in the current deck.
 | 17 | The same pattern on TikTok, X and Facebook | 0:30 | “This is not one app’s bug; the same shape is on three platforms.” |
 | 18 | If nobody changes the defaults, the defaults become the rules | 0:30 | “Liu et al.: actual settings matched what users wanted only 37 % of the time.” |
 | 19 | Privacy by default is a design choice | 0:30 | “The fix is a private starting point, not a longer settings menu.” |
-| 20 | Demo (poster) | 1:05 | Click the poster, let the video play, close the tab. |
+| 20 | Demo (poster) | 1:00 | Click the poster, let the video play, close the tab. |
 
 **Total: about 3:15.** If the talk is running late, skip slide 17 and say one sentence:
 “TikTok, X and Facebook show the same pattern.”
@@ -33,7 +33,7 @@ setting three menus deep.”
 
 **Slide 20 — video.** “This is the implementation: a real run on Android.” Click the poster once;
 the video opens in Drive and plays with narration. When it ends, close the tab and return to the
-deck. **Do not talk over the video**; it has its own narration. Total 64 seconds.
+deck. **Do not talk over the video**; it has its own narration. Total 60 seconds.
 
 ## If the video will not open
 

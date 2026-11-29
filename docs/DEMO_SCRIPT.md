@@ -7,7 +7,7 @@
 If Tianbin is absent, use `PRESENTER_HANDOFF.md` instead of this full script.
 
 > 中文提示：这是一份可以直接照着讲的稿子。英文句子是台上说的，括号里的中文是给你的操作提示。
-> 演示的核心是一段 64 秒的旁白视频（slide 20 的海报，点开即播）。台上的动作只有：点海报 → 播放 → 关标签页。
+> 演示的核心是一段 60 秒的旁白视频（slide 20 的海报，点开即播）。台上的动作只有：点海报 → 播放 → 关标签页。
 > 视频里的顺序：分数/GPS → caption 清理 → 人脸 → 批量 → 键盘。
 
 ---
@@ -34,7 +34,7 @@ Within Tianbin's 5:15:
 | 9:15–10:45 | 16 | Finding + audit table |
 | 10:45–11:45 | 17 | Cross-platform: TikTok / X / Facebook |
 | 11:45–12:45 | 18 | Why it is hard + 10-minute checklist |
-| 12:45–13:50 | 20 | **Video (1:04, narrated)** — click the poster, let it play |
+| 12:45–13:50 | 20 | **Video (1:00, narrated)** — click the poster, let it play |
 
 If the talk is running late, play the first 30 seconds (metadata + caption) and skip the rest.
 
@@ -42,7 +42,7 @@ If the talk is running late, play the first 30 seconds (metadata + caption) and 
 
 ## 0. The video slide (as built)
 
-Slide 20 is a poster linked to the **64-second narrated MP4** in the group folder. The video is a
+Slide 20 is a poster linked to the **60-second narrated MP4** in the group folder. The video is a
 real screen recording from an Android emulator, with English voice-over; no slides or stills inside
 the video except the left-hand captions.
 
@@ -54,12 +54,12 @@ the video except the left-hand captions.
 
 **Files**
 
-- `SafeToPost_Real_Demo.mp4` — 1920 × 1080, 64 s, H.264 + AAC, in the CSCI 180 group folder and on
+- `SafeToPost_Real_Demo.mp4` — 1920 × 1080, 60 s, H.264 + AAC, in the CSCI 180 group folder and on
   the presentation laptop.
 - Poster: the image on slide 20 / `docs/images/demo-poster.png` in the repo.
 - If Drive asks for access, open the local MP4 instead (double-click, play, return to the deck).
 
-**Timing:** 64 s. If the talk is late, play from 0:00 to 1:00 (metadata, caption and face scenes)
+**Timing:** 60 s. If the talk is late, play from 0:00 to 1:00 (metadata, caption and face scenes)
 and stop before the batch scene.
 
 ---

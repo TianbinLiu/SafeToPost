@@ -33,7 +33,7 @@ post-processing, not a lot of pitch-shifting.
 6. **Room tone is fine.** A completely silent track sounds synthetic; a −60 dB noise floor or very
    short room reverb can help, but it is optional.
 
-## Recommended pipeline for this video
+## Final choice for this video\n\n**`en-US-BrianNeural`, rate −5 %, pitch −2 Hz**, with the EQ/compression chain below. The v2 render is 60 seconds.\n\n## Recommended pipeline for this video
 
 - Voice: `en-US-BrianNeural` (casual, approachable) or `en-US-AndrewNeural` (warm, confident)
 - `--rate=-5% --pitch=-2Hz`
