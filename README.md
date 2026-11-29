@@ -97,7 +97,7 @@ selected faces ──► FaceBlur ──► MetadataStripper (re-encode) ──�
 | [MARKET_ANALYSIS.md](docs/MARKET_ANALYSIS.md) | Comparable products and follow-up opportunities |
 | [IME_FEASIBILITY.md](docs/IME_FEASIBILITY.md) | What a keyboard can and cannot check, and the prototype in this repo |
 | [DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) | 15-minute presentation script, video slide steps, fallbacks |
-| [PRESENTER_HANDOFF.md](docs/PRESENTER_HANDOFF.md) | 3-minute version of Tianbin's section for a substitute presenter |\n| [DEFENSE_NOTES.md](docs/DEFENSE_NOTES.md) | Anticipated questions with short answers and key numbers |
+| [VOICE_STYLE.md](docs/VOICE_STYLE.md) | Neural TTS voice options, pitch/rate, EQ and loudness settings |\n| [PRESENTER_HANDOFF.md](docs/PRESENTER_HANDOFF.md) | 3-minute version of Tianbin's section for a substitute presenter |\n| [DEFENSE_NOTES.md](docs/DEFENSE_NOTES.md) | Anticipated questions with short answers and key numbers |
 | [SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md) | What to submit, where it lives, and the pre-class checks |
 
 ## Repository map
