@@ -11,7 +11,7 @@ covers the evidence. His slides are **16–20** in the current deck.
 | 17 | The same pattern on TikTok, X and Facebook | 0:30 | “This is not one app’s bug; the same shape is on three platforms.” |
 | 18 | If nobody changes the defaults, the defaults become the rules | 0:30 | “Liu et al.: actual settings matched what users wanted only 37 % of the time.” |
 | 19 | Privacy by default is a design choice | 0:30 | “The fix is a private starting point, not a longer settings menu.” |
-| 20 | Demo (poster) | 1:00 | Click the poster, let the video play, close the tab. |
+| 20 | Demo video | 1:00 | Click the big play button; the video plays in the slide, fullscreen if needed. |
 
 **Total: about 3:15.** If the talk is running late, skip slide 17 and say one sentence:
 “TikTok, X and Facebook show the same pattern.”

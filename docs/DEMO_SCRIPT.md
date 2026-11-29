@@ -42,22 +42,23 @@ If the talk is running late, play the first 30 seconds (metadata + caption) and 
 
 ## 0. The video slide (as built)
 
-Slide 20 is a poster linked to the **60-second narrated MP4** in the group folder. The video is a
-real screen recording from an Android emulator, with English voice-over; no slides or stills inside
-the video except the left-hand captions.
+Slide 20 has the **60-second narrated MP4 embedded as a native Google Drive video object**, not a
+linked poster. It shows a large play button; click it and the video plays inside the slide, with a
+fullscreen button in the video controls.
 
-1. At 12:45, advance to slide 20.
-2. Click the poster once. A Drive tab opens with the video.
-3. Press play and **stop talking** — the video has its own narration.
-4. When it ends, close the tab and return to the deck.
-5. Say: “That is the whole flow: file, caption, faces, batch, keyboard — all on the phone.”
+1. At 12:45 advance to slide 20.
+2. Click the big play button.
+3. Stop talking — the video has its own narration.
+4. If the room needs a bigger image, use the fullscreen icon in the video controls; Esc returns.
+5. When it ends, continue with the next slide.
 
 **Files**
 
 - `SafeToPost_Real_Demo.mp4` — 1920 × 1080, 60 s, H.264 + AAC, in the CSCI 180 group folder and on
-  the presentation laptop.
-- Poster: the image on slide 20 / `docs/images/demo-poster-real-v2.png` in the repo.
-- If Drive asks for access, open the local MP4 instead (double-click, play, return to the deck).
+  the presentation laptop. The embedded copy is a Drive video, so it needs a network connection.
+- Local backup: the same MP4; if the embedded video will not load, play the file and return.
+- `docs/images/demo-poster-real-v2.png` is only the still used before the embed; the slide now uses
+  the video object.
 
 **Timing:** 60 s. If the talk is late, play from 0:00 to 1:00 (metadata, caption and face scenes)
 and stop before the batch scene.
