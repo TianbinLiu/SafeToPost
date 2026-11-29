@@ -56,7 +56,7 @@ the video except the left-hand captions.
 
 - `SafeToPost_Real_Demo.mp4` — 1920 × 1080, 60 s, H.264 + AAC, in the CSCI 180 group folder and on
   the presentation laptop.
-- Poster: the image on slide 20 / `docs/images/demo-poster.png` in the repo.
+- Poster: the image on slide 20 / `docs/images/demo-poster-real-v2.png` in the repo.
 - If Drive asks for access, open the local MP4 instead (double-click, play, return to the deck).
 
 **Timing:** 60 s. If the talk is late, play from 0:00 to 1:00 (metadata, caption and face scenes)
