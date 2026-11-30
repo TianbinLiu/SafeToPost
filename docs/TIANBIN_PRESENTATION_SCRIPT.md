@@ -97,10 +97,10 @@ After the video:
 ### Slide 23: Conclusion
 
 **English**
-> “Three things to remember. Collection is broad and mostly invisible. Tracking follows you off the app. And defaults decide exposure. One sentence: privacy by default moves the safe choice from a settings menu to the starting point. Thank you. Questions?”
+> “Three things to remember. Collection is broad and mostly invisible. Tracking follows you off the app. And defaults decide exposure. In conclusion, we should move privacy by default from a settings menu to the starting point. Thank you. Questions?”
 
 **中文**
-> “记住三件事。收集很广，而且大部分是看不见的。追踪会跟着你到站外。默认值决定暴露程度。一句话：隐私默认值应该把安全的选择从设置菜单里，移到起点。谢谢，有问题吗？”
+> “记住三件事。收集很广，而且大部分是看不见的。追踪会跟着你到站外。默认值决定暴露程度。总之，我们应该把隐私默认值从设置菜单移到起点。谢谢，有问题吗？”
 
 ---
 
@@ -122,7 +122,7 @@ After the video:
 >
 > “那默认值应该是什么？不应该是一个更长的菜单。应该是未成年人默认私密、广告个性化主动选择加入，以及一个一屏就能看懂的 who can see this 预览。”
 >
-> “记住三件事。收集很广，而且大部分是看不见的。追踪会跟着你到站外。默认值决定暴露程度。一句话：隐私默认值应该把安全的选择从设置菜单里，移到起点。谢谢，有问题吗？”
+> “记住三件事。收集很广，而且大部分是看不见的。追踪会跟着你到站外。默认值决定暴露程度。总之，我们应该把隐私默认值从设置菜单移到起点。谢谢，有问题吗？”
 
 ---
 
