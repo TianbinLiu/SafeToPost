@@ -47,10 +47,10 @@
 ### Slide 18: Finding
 
 **English**
-> “Ten of the eleven start in the more exposed state. Private account is off, so the account is public. Tags, mentions, comments, messages and group chats are open to everyone. Activity status is on. Only website embeds starts off, and for this setting off is the safer state. So before a new user makes a choice, the account is already discoverable, taggable, messageable and targetable. That is the message: ten out of eleven.”
+> “We found out that ten of the eleven start in the more exposed state. Private account is off, so the account is public. Tags, mentions, comments, messages and group chats are open to everyone. Activity status is on. Only website embeds is off, and for this setting off is the safer state. So before a new user makes a choice, the account is already discoverable, taggable, messageable and targetable. That is the message: ten out of eleven.”
 
 **中文**
-> “十一项里有十项一开始就处在更暴露的状态。Private account 是关的，所以账号是公开的。标签、提及、评论、私信和群聊都对所有人开放。活跃状态是开着的。只有网页嵌入是关的，而这一项的关反而是更安全的状态。所以新用户还没做选择，账号就已经可以被发现、被标记、被私信、被定向。这就是重点：十一项里有十项。”
+> “我们发现，十一项里有十项一开始就处在更暴露的状态。Private account 是关的，所以账号是公开的。标签、提及、评论、私信和群聊都对所有人开放。活跃状态是开着的。只有网页嵌入是关的，而这一项的关反而是更安全的状态。所以新用户还没做选择，账号就已经可以被发现、被标记、被私信、被定向。这就是重点：十一项里有十项。”
 
 ### Slide 19: Cross platform
 
@@ -110,7 +110,7 @@ After the video:
 >
 > “我建了一个全新的 Instagram 账号，什么都没改。然后把新用户真正会看到的十一项可见性和触达设置记了下来，比如标签、评论、私信和活跃状态。重点不是隐藏菜单，重点是账号一开始的状态。”
 >
-> “十一项里有十项一开始就处在更暴露的状态。Private account 是关的，所以账号是公开的。标签、提及、评论、私信和群聊都对所有人开放。活跃状态是开着的。只有网页嵌入是关的，而这一项的关反而是更安全的状态。所以新用户还没做选择，账号就已经可以被发现、被标记、被私信、被定向。这就是重点：十一项里有十项。”
+> “我们发现，十一项里有十项一开始就处在更暴露的状态。Private account 是关的，所以账号是公开的。标签、提及、评论、私信和群聊都对所有人开放。活跃状态是开着的。只有网页嵌入是关的，而这一项的关反而是更安全的状态。所以新用户还没做选择，账号就已经可以被发现、被标记、被私信、被定向。这就是重点：十一项里有十项。”
 >
 > “同样的模式也出现在 TikTok、X 和 Facebook 上。TikTok 一开始是公开账号，X 是公开帖子，Facebook 可以被公开看到和搜索到。但 X 默认锁住私信，Instagram 默认关掉网页嵌入。所以安全的默认值是能做到的，这是一个产品选择。”
 >
@@ -134,7 +134,7 @@ Eleven settings recorded.
 Starting state, not hidden menu.
 
 **18 FINDING**
-Ten of eleven exposed.
+We found ten of eleven exposed.
 Private off, so public.
 Reach settings Everyone.
 Website embeds off is safer.
