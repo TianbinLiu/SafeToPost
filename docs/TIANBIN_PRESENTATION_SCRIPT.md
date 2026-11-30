@@ -63,10 +63,10 @@
 ### Slide 20: Why it stays that way
 
 **English**
-> “Why don't people just change it? The research found that users' settings matched their preferences only thirty seven percent of the time. When they missed, the account was more exposed than intended. That is a design failure, not a user failure. And the manual fix is six toggles in different menus. So user effort should not be the only defense.”
+> “Why don't people just change it? The research found that users' settings matched their preferences only thirty seven percent of the time. The account was more exposed than intended when they missed. That is a design failure, not a user failure. And the manual fix is six toggles in different menus. So user effort should not be the only defense.”
 
 **中文**
-> “那为什么大家不直接去改呢？研究发现，用户的实际设置只有百分之三十七的时候符合他们的偏好。一旦不符合，账号往往比他们想的更暴露。这是设计的失败，不是用户的失败。而且手动修复要在不同菜单里改六个开关。所以用户自己的努力，不应该成为唯一的防线。”
+> “那为什么大家不直接去改呢？研究发现，用户的实际设置只有百分之三十七的时候符合他们的偏好。账号往往比他们想的更暴露，尤其是在设置没匹配上的时候。这是设计的失败，不是用户的失败。而且手动修复要在不同菜单里改六个开关。所以用户自己的努力，不应该成为唯一的防线。”
 
 ### Slide 21: Demo
 
@@ -114,7 +114,7 @@ After the video:
 >
 > “同样的模式也出现在 TikTok、X 和 Facebook 上。TikTok 一开始是公开账号，X 是公开帖子，Facebook 可以被公开看到和搜索到。但 X 默认锁住私信，Instagram 默认关掉网页嵌入。所以安全的默认值是能做到的，这是一个产品选择。”
 >
-> “那为什么大家不直接去改呢？研究发现，用户的实际设置只有百分之三十七的时候符合他们的偏好。一旦不符合，账号往往比他们想的更暴露。这是设计的失败，不是用户的失败。而且手动修复要在不同菜单里改六个开关。所以用户自己的努力，不应该成为唯一的防线。”
+> “那为什么大家不直接去改呢？研究发现，用户的实际设置只有百分之三十七的时候符合他们的偏好。账号往往比他们想的更暴露，尤其是在设置没匹配上的时候。这是设计的失败，不是用户的失败。而且手动修复要在不同菜单里改六个开关。所以用户自己的努力，不应该成为唯一的防线。”
 >
 > “我们做了一个工具。Safe to Post 是一个真实的 Android 应用，它会在你发照片之前先检查一遍：读取元数据、检查文案、找出人脸、批量清理。所有处理都留在手机里，不需要账号，也不会上传。下面是一个六十秒的演示。”
 >
