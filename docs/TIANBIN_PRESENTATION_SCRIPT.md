@@ -89,7 +89,7 @@ After the video:
 ### Slide 22: The fix
 
 **English**
-> “What should the default be? It should not be a longer menu. It should be private by default for minors, opt in ad personalization, and a one screen who can see this preview.”
+> “What should the default be? It should not be a longer menu. It should be private by default for minors, opt in ads personalization, and a one screen who can see this preview.”
 
 **中文**
 > “那默认值应该是什么？不应该是一个更长的菜单。应该是未成年人默认私密、广告个性化主动选择加入，以及一个一屏就能看懂的 who can see this 预览。”
