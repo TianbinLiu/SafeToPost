@@ -16,7 +16,7 @@
 | Time | Slide | Content |
 |---|---|---|
 | 0:00 to 0:05 | none | Start after Jason |
-| 0:05 to 0:35 | 17 | Method: fresh account, eleven settings |
+| 0:05 to 0:35 | 17 | Method: new account, eleven settings |
 | 0:35 to 1:30 | 18 | Finding: ten of eleven exposed |
 | 1:30 to 2:05 | 19 | Cross platform |
 | 2:05 to 3:00 | 20 | Why it stays that way |
@@ -39,7 +39,7 @@
 ### Slide 17: Method
 
 **English**
-> “I made a fresh Instagram account and changed nothing. Then I wrote down eleven visibility and reach settings a new user actually sees, like tags, comments, messages and activity status. The point is not a hidden menu. The point is the starting state.”
+> “I made a new Instagram account and changed nothing. Then I wrote down eleven visibility and reach settings a new user actually sees, like tags, comments, messages and activity status. The point is not a hidden menu. The point is the starting state.”
 
 **中文**
 > “我建了一个全新的 Instagram 账号，什么都没改。然后把新用户真正会看到的十一项可见性和触达设置记了下来，比如标签、评论、私信和活跃状态。重点不是隐藏菜单，重点是账号一开始的状态。”
@@ -129,7 +129,7 @@ After the video:
 ## Cue card
 
 **17 METHOD**
-Fresh account, nothing changed.
+New account, nothing changed.
 Eleven settings recorded.
 Starting state, not hidden menu.
 
@@ -186,7 +186,7 @@ Do not cut slide 18.
 > “Because off means different things per setting. Private account off means public, which is exposed. Website embeds off means safer. The count is ten exposed and one safe.”
 
 **How did you check the defaults?**
-> “I made a fresh account, changed nothing, and recorded each setting before touching anything.”
+> “I made a new account, changed nothing, and recorded each setting before touching anything.”
 
 **Is thirty seven percent still valid?**
 > “It comes from a 2011 study, so I use it as evidence of the pattern, not as a current statistic.”
