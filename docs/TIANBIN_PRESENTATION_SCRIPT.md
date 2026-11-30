@@ -51,10 +51,10 @@
 ### Slide 18: Finding
 
 **English**
-> “Ten of the eleven start on the more public option. Private account is off, tags, mentions, comments, messages and group chats are open to everyone, activity status is on, and only website embeds starts off. So before a new user makes a single choice, the account is already discoverable, taggable, messageable and targetable. If you look at the table, two rows matter most: private account is off, and every reach setting is on Everyone. That is the message, ten out of eleven.”
+> “Ten of the eleven start in the more exposed state. Private account is off, which means the account is public; tags, mentions, comments, messages and group chats are open to everyone; activity status is on; and only website embeds starts off, which is the safer state. One detail: off means different things here. For private account, off means public. For website embeds, off means safer. So before a new user makes a single choice, the account is already discoverable, taggable, messageable and targetable. If you look at the table, two rows matter most: private account is off, and every reach setting is on Everyone. That is the message, ten out of eleven.”
 
 **中文**
-> “十一项里有十项一开始就选了更公开的那个选项。Private account 是关的，标签、提及、评论、私信和群聊都对所有人开放，活跃状态是开着的，只有网页嵌入是关的。所以新用户还没做任何一个选择，账号就已经可以被发现、被标记、被私信、被定向。看表格的话，最重要的两行是：private account 是关的，以及所有触达设置都是 Everyone。这就是我要说的重点，十一项里有十项。”
+> “十一项里有十项一开始就处在更暴露的状态。Private account 是关的，意思是账号公开；标签、提及、评论、私信和群聊都对所有人开放；活跃状态是开着的；只有网页嵌入是关的，而网页嵌入关掉反而是更安全的状态。所以新用户还没做任何一个选择，账号就已经可以被发现、被标记、被私信、被定向。看表格的话，最重要的两行是：private account 是关的，以及所有触达设置都是 Everyone。这就是我要说的重点，十一项里有十项。”
 
 *(Point at the table once. Do not read the rows.)*
 
@@ -209,7 +209,7 @@ If you have thirty extra seconds, add this after slide 18:
 **How did you check the defaults?**
 > “I made a fresh account on the same device and changed nothing. I recorded each setting before touching anything, then repeated the check on TikTok, X and Facebook.”
 
-**Why eleven settings?**
+**Why ten and not nine?**\n> “Because off means different things per setting. Private account off means public, which is exposed. Website embeds off means safer. The count is ten exposed and one safe.”\n\n**Why eleven settings?**
 > “I focused on the settings a new user actually sees on the first privacy screen, because I wanted the starting state, not the full menu.”
 
 **Is thirty seven percent still valid?**
