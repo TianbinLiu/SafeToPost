@@ -63,7 +63,7 @@
 ### Slide 20: Why it stays that way
 
 **English**
-> “Why don't people just change it? The research found that users' settings matched their preferences only thirty seven percent of the time. The account was more exposed than intended when they missed. That is a design failure, not a user failure. And the manual fix is six toggles in different menus. So user effort should not be the only defense.”
+> “Why don't people just change it? The research found that, for users' settings, only thirty seven percent of the time did they match their preferences. The account was more exposed than intended when they missed. That is a design failure, not a user failure. And the manual fix is six toggles in different menus. So user effort should not be the only defense.”
 
 **中文**
 > “那为什么大家不直接去改呢？研究发现，用户的实际设置只有百分之三十七的时候符合他们的偏好。账号往往比他们想的更暴露，尤其是在设置没匹配上的时候。这是设计的失败，不是用户的失败。而且手动修复要在不同菜单里改六个开关。所以用户自己的努力，不应该成为唯一的防线。”
