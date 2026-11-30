@@ -39,10 +39,10 @@
 ### Slide 17: Method
 
 **English**
-> “I made a new Instagram account and changed nothing. Then I wrote down eleven visibility and reach settings a new user actually sees, like tags, comments, messages and activity status. The point is not a hidden menu. The point is the starting state.”
+> “I made a new Instagram account without changing any of the default settings. Then I wrote down eleven visibility and reach settings a new user actually sees, like tags, comments, messages and activity status. The point is not a hidden menu. The point is the starting state.”
 
 **中文**
-> “我建了一个全新的 Instagram 账号，什么都没改。然后把新用户真正会看到的十一项可见性和触达设置记了下来，比如标签、评论、私信和活跃状态。重点不是隐藏菜单，重点是账号一开始的状态。”
+> “我建了一个新的 Instagram 账号，没有改任何默认设置。然后把新用户真正会看到的十一项可见性和触达设置记了下来，比如标签、评论、私信和活跃状态。重点不是隐藏菜单，重点是账号一开始的状态。”
 
 ### Slide 18: Finding
 
@@ -108,7 +108,7 @@ After the video:
 
 > “谢谢 Jason。平台收集数据，追踪器把数据带到站外，而设置决定谁能看到这些内容。我想用一个全新的账号，让大家看看这件事在现实里是什么样子。”
 >
-> “我建了一个全新的 Instagram 账号，什么都没改。然后把新用户真正会看到的十一项可见性和触达设置记了下来，比如标签、评论、私信和活跃状态。重点不是隐藏菜单，重点是账号一开始的状态。”
+> “我建了一个新的 Instagram 账号，没有改任何默认设置。然后把新用户真正会看到的十一项可见性和触达设置记了下来，比如标签、评论、私信和活跃状态。重点不是隐藏菜单，重点是账号一开始的状态。”
 >
 > “我们发现，十一项里有十项一开始就处在更暴露的状态。Private account 是关的，所以账号默认是公开的。标签、提及、评论、私信和群聊都对所有人开放。活跃状态是开着的。只有网页嵌入，关掉的时候更安全，它默认是关的。所以新用户还没做选择，账号就已经可以被发现、被标记、被私信、被定向。”
 >
